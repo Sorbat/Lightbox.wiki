@@ -1,4 +1,4 @@
 Welcome to the Lightbox wiki!
 
 
-![alt](/main/image.jpg)
+![alt](https://github.com/Sorbat/Lightbox/blob/main/image.jpg)
